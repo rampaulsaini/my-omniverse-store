@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-11-28T13:36:51.523411+00:00",
+  "generated_at_utc": "2026-11-28T21:18:22.505351+00:00",
   "principle": "production-first",
   "pipeline": [
     "INSTITUTE_DISCOVERY",
