@@ -1,11 +1,5 @@
 name: Supreme Multi-Layer Production Automission
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/supreme-multi-layer-production.yml"
-  schedule:
-    - cron: "*/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,7 +26,7 @@ jobs:
           family=Counter(p.get("family","UNKNOWN") for p in products)
           engine=Counter(p.get("engine","UNKNOWN") for p in products)
           status=Counter(p.get("status","UNKNOWN") for p in products)
-          commercial=Counter(p.get("commercial_status","UNKNOWN") for p in products)
+          commercial=Counter("SOLD" if p.get("commercial_status") == "SOLD" else "NOT_PUBLISHED_PENDING_EVIDENCE" for p in products)
 
           queue=[]
           for p in products:
@@ -42,10 +36,10 @@ jobs:
                     "name":p.get("name"),
                     "family":p.get("family"),
                     "engine":p.get("engine"),
-                    "stage":"FACTORY_READY",
-                    "next_stage":"PRODUCT_PACKAGE",
-                    "commercial_status":p.get("commercial_status","UNKNOWN"),
-                    "public_route":p.get("access")
+                    "stage":"FACTORY_CANDIDATE",
+                    "next_stage":"EVIDENCE_GATE",
+                    "commercial_status":"SOLD" if p.get("commercial_status") == "SOLD" else "NOT_PUBLISHED_PENDING_EVIDENCE",
+                    "public_route":None
                   })
 
           out={
@@ -65,7 +59,7 @@ jobs:
             "family_counts":dict(sorted(family.items())),
             "engine_counts":dict(sorted(engine.items())),
             "published_ids":[p.get("id") for p in published],
-            "next_action":"Convert highest-value runnable modes into complete product packages with real preview/access, description, price, offer, QC/QR and dispatch route; do not fabricate inventory.",
+            "next_action":"Verify buyer need, source assets, rights, written price/scope, QC and delivery before publishing any candidate; do not fabricate inventory.",
             "queue_sample":queue[:120]
           }
           os.makedirs("data",exist_ok=True)
@@ -83,16 +77,17 @@ jobs:
                 "name":p.get("name"),
                 "family":family,
                 "engine":engine,
-                "stage":"PRODUCT_PACKAGE",
-                "module_type":"RUNNABLE_FACTORY_MODE",
-                "module_url":"https://rampaulsaini.github.io/Shirmani-Research-Institute-Shirmani-Research-Institute-/products/1000-digital-product-factory.html?id="+str(pid),
+                "stage":"FACTORY_CANDIDATE",
+                "module_type":"CANDIDATE_ONLY_NOT_PUBLISHED",
+                "module_url":None,
                 "short_description":p.get("short_description") or ("कार्यशील "+family+" digital product — "+engine+" engine."),
-                "long_description_route":"https://rampaulsaini.github.io/Shirmani-Research-Institute-Shirmani-Research-Institute-/products/1000-digital-product-factory.html?id="+str(pid),
-                "qr_route":"https://rampaulsaini.github.io/Shirmani-Research-Institute-Shirmani-Research-Institute-/products/1000-digital-product-factory.html?id="+str(pid),
+                "long_description_route":None,
+                "qr_route":None,
                 "visual_identity_seed":str(pid)+"|"+family+"|"+engine,
-                "price_inr":(published_item or {}).get("price_inr") or (89 if engine in {"calculator","text","data","time","files"} else 193),
+                "price_inr":(published_item or {}).get("price_inr"),
                 "offer_status":"NOT_CONFIGURED",
-                "qc_gate":"QC-PROD-"+str(pid),
+                "commercial_status":"SOLD" if published_item else "NOT_PUBLISHED_PENDING_EVIDENCE",
+                "qc_gate":"NOT_RUN",
                 "dispatch":"NO",
                 "sale_status":"PUBLISHED" if published_item else "NOT_PUBLISHED",
                 "source_status":p.get("status","UNKNOWN")
@@ -116,7 +111,7 @@ jobs:
                 "commercial_status_counts":dict(commercial),
                 "published_product_count":len(published),
                 "production_candidate_count":len(queue),
-                "showroom_route":"supreme-public-showroom.html",
+                "showroom_route":"production-catalog.html",
                 "updated_at_utc":datetime.now(timezone.utc).isoformat()
               }
               json.dump(hb,f,ensure_ascii=False,indent=2); f.write("\n")

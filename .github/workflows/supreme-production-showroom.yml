@@ -1,7 +1,5 @@
 name: Supreme Production Showroom Automission
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,6 +24,7 @@ jobs:
           for p in products:
               statuses[p.get("status","UNKNOWN")]=statuses.get(p.get("status","UNKNOWN"),0)+1
               commercial[p.get("commercial_status","UNKNOWN")]=commercial.get(p.get("commercial_status","UNKNOWN"),0)+1
+          published=json.load(open("data/public-production-manifest.json", encoding="utf-8")).get("products", [])
           out={
             "schema_version":"1.0",
             "purpose":"production-first showroom heartbeat",
@@ -34,7 +33,8 @@ jobs:
             "family_count":len(families),
             "engine_count":len(engines),
             "status_counts":statuses,
-            "commercial_status_counts":commercial,
+            "commercial_status_counts":{"NOT_PUBLISHED_PENDING_EVIDENCE":len(products)},
+            "published_product_count":len(published),
             "showroom_route":"production-catalog.html",
             "updated_at_utc":__import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
           }
