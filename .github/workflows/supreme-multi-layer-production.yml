@@ -1,11 +1,5 @@
 name: Supreme Multi-Layer Production Automission
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/supreme-multi-layer-production.yml"
-  schedule:
-    - cron: "*/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,7 +26,7 @@ jobs:
           family=Counter(p.get("family","UNKNOWN") for p in products)
           engine=Counter(p.get("engine","UNKNOWN") for p in products)
           status=Counter(p.get("status","UNKNOWN") for p in products)
-          commercial=Counter(p.get("commercial_status","UNKNOWN") for p in products)
+          commercial=Counter("SOLD" if p.get("commercial_status") == "SOLD" else "NOT_PUBLISHED_PENDING_EVIDENCE" for p in products)
 
           queue=[]
           for p in products:
@@ -44,7 +38,7 @@ jobs:
                     "engine":p.get("engine"),
                     "stage":"FACTORY_READY",
                     "next_stage":"PRODUCT_PACKAGE",
-                    "commercial_status":p.get("commercial_status","UNKNOWN"),
+                    "commercial_status":"SOLD" if p.get("commercial_status") == "SOLD" else "NOT_PUBLISHED_PENDING_EVIDENCE",
                     "public_route":p.get("access")
                   })
 
@@ -65,7 +59,7 @@ jobs:
             "family_counts":dict(sorted(family.items())),
             "engine_counts":dict(sorted(engine.items())),
             "published_ids":[p.get("id") for p in published],
-            "next_action":"Convert highest-value runnable modes into complete product packages with real preview/access, description, price, offer, QC/QR and dispatch route; do not fabricate inventory.",
+            "next_action":"Verify buyer need, source assets, rights, written price/scope, QC and delivery before publishing any candidate; do not fabricate inventory.",
             "queue_sample":queue[:120]
           }
           os.makedirs("data",exist_ok=True)
