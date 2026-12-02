@@ -14,7 +14,7 @@
   ],
   "counts": {
     "factory_modes": 5000,
-    "published_products": 4,
+    "published_products": 0,
     "production_candidates": 5000,
     "families": 25,
     "engines": 25
@@ -23,7 +23,7 @@
     "READY_FOR_QC": 5000
   },
   "commercial_status": {
-    "CATALOG_READY": 5000
+    "NOT_PUBLISHED_PENDING_EVIDENCE": 5000
   },
   "family_counts": {
     "AI Prompt Tools": 200,
@@ -79,22 +79,17 @@
     "time": 200,
     "visual": 200
   },
-  "published_ids": [
-    "SV1001",
-    "SV1002",
-    "SV1003",
-    "SV1004"
-  ],
-  "next_action": "Convert highest-value runnable modes into complete product packages with real preview/access, description, price, offer, QC/QR and dispatch route; do not fabricate inventory.",
+  "published_ids": [],
+  "next_action": "Verify real source assets, buyer demand, rights, final price/scope, QC and delivery for a specific candidate before any public publication; do not fabricate inventory.",
   "queue_sample": [
     {
       "id": "SP-0001",
       "name": "SHIRMANI Starter Counting & Math 0001",
       "family": "Counting & Math",
       "engine": "calculator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0001"
     },
     {
@@ -102,9 +97,9 @@
       "name": "SHIRMANI Quick Text & Language 0002",
       "family": "Text & Language",
       "engine": "text",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0002"
     },
     {
@@ -112,9 +107,9 @@
       "name": "SHIRMANI Pro SEO & Web 0003",
       "family": "SEO & Web",
       "engine": "seo",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0003"
     },
     {
@@ -122,9 +117,9 @@
       "name": "SHIRMANI Studio Data Tools 0004",
       "family": "Data Tools",
       "engine": "data",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0004"
     },
     {
@@ -132,9 +127,9 @@
       "name": "SHIRMANI Mini Sketch & Drawing 0005",
       "family": "Sketch & Drawing",
       "engine": "draw",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0005"
     },
     {
@@ -142,9 +137,9 @@
       "name": "SHIRMANI Advanced Painting & Pixel Art 0006",
       "family": "Painting & Pixel Art",
       "engine": "pixel",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0006"
     },
     {
@@ -152,9 +147,9 @@
       "name": "SHIRMANI Smart Mini Games 0007",
       "family": "Mini Games",
       "engine": "game",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0007"
     },
     {
@@ -162,9 +157,9 @@
       "name": "SHIRMANI Express Education 0008",
       "family": "Education",
       "engine": "quiz",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0008"
     },
     {
@@ -172,9 +167,9 @@
       "name": "SHIRMANI Creator Research 0009",
       "family": "Research",
       "engine": "research",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0009"
     },
     {
@@ -182,9 +177,9 @@
       "name": "SHIRMANI Research Productivity 0010",
       "family": "Productivity",
       "engine": "productivity",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0010"
     },
     {
@@ -192,9 +187,9 @@
       "name": "SHIRMANI Classroom Audio & Media 0011",
       "family": "Audio & Media",
       "engine": "media",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0011"
     },
     {
@@ -202,9 +197,9 @@
       "name": "SHIRMANI Mobile Commerce 0012",
       "family": "Commerce",
       "engine": "commerce",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0012"
     },
     {
@@ -212,9 +207,9 @@
       "name": "SHIRMANI Visual Accessibility 0013",
       "family": "Accessibility",
       "engine": "access",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0013"
     },
     {
@@ -222,9 +217,9 @@
       "name": "SHIRMANI Batch Visualization 0014",
       "family": "Visualization",
       "engine": "visual",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0014"
     },
     {
@@ -232,9 +227,9 @@
       "name": "SHIRMANI Insight Security & Quality 0015",
       "family": "Security & Quality",
       "engine": "quality",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0015"
     },
     {
@@ -242,9 +237,9 @@
       "name": "SHIRMANI Toolkit AI Prompt Tools 0016",
       "family": "AI Prompt Tools",
       "engine": "ai",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0016"
     },
     {
@@ -252,9 +247,9 @@
       "name": "SHIRMANI Generator ML/NLP Tools 0017",
       "family": "ML/NLP Tools",
       "engine": "nlp",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0017"
     },
     {
@@ -262,9 +257,9 @@
       "name": "SHIRMANI Analyzer Quantum-Inspired 0018",
       "family": "Quantum-Inspired",
       "engine": "quantum",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0018"
     },
     {
@@ -272,9 +267,9 @@
       "name": "SHIRMANI Planner Engineering 0019",
       "family": "Engineering",
       "engine": "engineering",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0019"
     },
     {
@@ -282,9 +277,9 @@
       "name": "SHIRMANI Lab Knowledge 0020",
       "family": "Knowledge",
       "engine": "knowledge",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0020"
     },
     {
@@ -292,9 +287,9 @@
       "name": "SHIRMANI Workspace Calendar & Time 0021",
       "family": "Calendar & Time",
       "engine": "time",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0021"
     },
     {
@@ -302,9 +297,9 @@
       "name": "SHIRMANI Dashboard Files & Formats 0022",
       "family": "Files & Formats",
       "engine": "files",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0022"
     },
     {
@@ -312,9 +307,9 @@
       "name": "SHIRMANI Explorer Marketing 0023",
       "family": "Marketing",
       "engine": "marketing",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0023"
     },
     {
@@ -322,9 +317,9 @@
       "name": "SHIRMANI Builder Creator Tools 0024",
       "family": "Creator Tools",
       "engine": "creator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0024"
     },
     {
@@ -332,9 +327,9 @@
       "name": "SHIRMANI Converter Nature & Earth 0025",
       "family": "Nature & Earth",
       "engine": "nature",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0025"
     },
     {
@@ -342,9 +337,9 @@
       "name": "SHIRMANI Inspector Counting & Math 0026",
       "family": "Counting & Math",
       "engine": "calculator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0026"
     },
     {
@@ -352,9 +347,9 @@
       "name": "SHIRMANI Composer Text & Language 0027",
       "family": "Text & Language",
       "engine": "text",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0027"
     },
     {
@@ -362,9 +357,9 @@
       "name": "SHIRMANI Maker SEO & Web 0028",
       "family": "SEO & Web",
       "engine": "seo",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0028"
     },
     {
@@ -372,9 +367,9 @@
       "name": "SHIRMANI Trainer Data Tools 0029",
       "family": "Data Tools",
       "engine": "data",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0029"
     },
     {
@@ -382,9 +377,9 @@
       "name": "SHIRMANI Simulator Sketch & Drawing 0030",
       "family": "Sketch & Drawing",
       "engine": "draw",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0030"
     },
     {
@@ -392,9 +387,9 @@
       "name": "SHIRMANI Manager Painting & Pixel Art 0031",
       "family": "Painting & Pixel Art",
       "engine": "pixel",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0031"
     },
     {
@@ -402,9 +397,9 @@
       "name": "SHIRMANI Tracker Mini Games 0032",
       "family": "Mini Games",
       "engine": "game",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0032"
     },
     {
@@ -412,9 +407,9 @@
       "name": "SHIRMANI Mapper Education 0033",
       "family": "Education",
       "engine": "quiz",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0033"
     },
     {
@@ -422,9 +417,9 @@
       "name": "SHIRMANI Canvas Research 0034",
       "family": "Research",
       "engine": "research",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0034"
     },
     {
@@ -432,9 +427,9 @@
       "name": "SHIRMANI Workbench Productivity 0035",
       "family": "Productivity",
       "engine": "productivity",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0035"
     },
     {
@@ -442,9 +437,9 @@
       "name": "SHIRMANI Console Audio & Media 0036",
       "family": "Audio & Media",
       "engine": "media",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0036"
     },
     {
@@ -452,9 +447,9 @@
       "name": "SHIRMANI Assistant Commerce 0037",
       "family": "Commerce",
       "engine": "commerce",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0037"
     },
     {
@@ -462,9 +457,9 @@
       "name": "SHIRMANI Monitor Accessibility 0038",
       "family": "Accessibility",
       "engine": "access",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0038"
     },
     {
@@ -472,9 +467,9 @@
       "name": "SHIRMANI Archive Visualization 0039",
       "family": "Visualization",
       "engine": "visual",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0039"
     },
     {
@@ -482,9 +477,9 @@
       "name": "SHIRMANI Universal Security & Quality 0040",
       "family": "Security & Quality",
       "engine": "quality",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0040"
     },
     {
@@ -492,9 +487,9 @@
       "name": "SHIRMANI Starter AI Prompt Tools 0041",
       "family": "AI Prompt Tools",
       "engine": "ai",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0041"
     },
     {
@@ -502,9 +497,9 @@
       "name": "SHIRMANI Quick ML/NLP Tools 0042",
       "family": "ML/NLP Tools",
       "engine": "nlp",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0042"
     },
     {
@@ -512,9 +507,9 @@
       "name": "SHIRMANI Pro Quantum-Inspired 0043",
       "family": "Quantum-Inspired",
       "engine": "quantum",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0043"
     },
     {
@@ -522,9 +517,9 @@
       "name": "SHIRMANI Studio Engineering 0044",
       "family": "Engineering",
       "engine": "engineering",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0044"
     },
     {
@@ -532,9 +527,9 @@
       "name": "SHIRMANI Mini Knowledge 0045",
       "family": "Knowledge",
       "engine": "knowledge",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0045"
     },
     {
@@ -542,9 +537,9 @@
       "name": "SHIRMANI Advanced Calendar & Time 0046",
       "family": "Calendar & Time",
       "engine": "time",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0046"
     },
     {
@@ -552,9 +547,9 @@
       "name": "SHIRMANI Smart Files & Formats 0047",
       "family": "Files & Formats",
       "engine": "files",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0047"
     },
     {
@@ -562,9 +557,9 @@
       "name": "SHIRMANI Express Marketing 0048",
       "family": "Marketing",
       "engine": "marketing",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0048"
     },
     {
@@ -572,9 +567,9 @@
       "name": "SHIRMANI Creator Creator Tools 0049",
       "family": "Creator Tools",
       "engine": "creator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0049"
     },
     {
@@ -582,9 +577,9 @@
       "name": "SHIRMANI Research Nature & Earth 0050",
       "family": "Nature & Earth",
       "engine": "nature",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0050"
     },
     {
@@ -592,9 +587,9 @@
       "name": "SHIRMANI Classroom Counting & Math 0051",
       "family": "Counting & Math",
       "engine": "calculator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0051"
     },
     {
@@ -602,9 +597,9 @@
       "name": "SHIRMANI Mobile Text & Language 0052",
       "family": "Text & Language",
       "engine": "text",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0052"
     },
     {
@@ -612,9 +607,9 @@
       "name": "SHIRMANI Visual SEO & Web 0053",
       "family": "SEO & Web",
       "engine": "seo",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0053"
     },
     {
@@ -622,9 +617,9 @@
       "name": "SHIRMANI Batch Data Tools 0054",
       "family": "Data Tools",
       "engine": "data",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0054"
     },
     {
@@ -632,9 +627,9 @@
       "name": "SHIRMANI Insight Sketch & Drawing 0055",
       "family": "Sketch & Drawing",
       "engine": "draw",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0055"
     },
     {
@@ -642,9 +637,9 @@
       "name": "SHIRMANI Toolkit Painting & Pixel Art 0056",
       "family": "Painting & Pixel Art",
       "engine": "pixel",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0056"
     },
     {
@@ -652,9 +647,9 @@
       "name": "SHIRMANI Generator Mini Games 0057",
       "family": "Mini Games",
       "engine": "game",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0057"
     },
     {
@@ -662,9 +657,9 @@
       "name": "SHIRMANI Analyzer Education 0058",
       "family": "Education",
       "engine": "quiz",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0058"
     },
     {
@@ -672,9 +667,9 @@
       "name": "SHIRMANI Planner Research 0059",
       "family": "Research",
       "engine": "research",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0059"
     },
     {
@@ -682,9 +677,9 @@
       "name": "SHIRMANI Lab Productivity 0060",
       "family": "Productivity",
       "engine": "productivity",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0060"
     },
     {
@@ -692,9 +687,9 @@
       "name": "SHIRMANI Workspace Audio & Media 0061",
       "family": "Audio & Media",
       "engine": "media",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0061"
     },
     {
@@ -702,9 +697,9 @@
       "name": "SHIRMANI Dashboard Commerce 0062",
       "family": "Commerce",
       "engine": "commerce",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0062"
     },
     {
@@ -712,9 +707,9 @@
       "name": "SHIRMANI Explorer Accessibility 0063",
       "family": "Accessibility",
       "engine": "access",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0063"
     },
     {
@@ -722,9 +717,9 @@
       "name": "SHIRMANI Builder Visualization 0064",
       "family": "Visualization",
       "engine": "visual",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0064"
     },
     {
@@ -732,9 +727,9 @@
       "name": "SHIRMANI Converter Security & Quality 0065",
       "family": "Security & Quality",
       "engine": "quality",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0065"
     },
     {
@@ -742,9 +737,9 @@
       "name": "SHIRMANI Inspector AI Prompt Tools 0066",
       "family": "AI Prompt Tools",
       "engine": "ai",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0066"
     },
     {
@@ -752,9 +747,9 @@
       "name": "SHIRMANI Composer ML/NLP Tools 0067",
       "family": "ML/NLP Tools",
       "engine": "nlp",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0067"
     },
     {
@@ -762,9 +757,9 @@
       "name": "SHIRMANI Maker Quantum-Inspired 0068",
       "family": "Quantum-Inspired",
       "engine": "quantum",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0068"
     },
     {
@@ -772,9 +767,9 @@
       "name": "SHIRMANI Trainer Engineering 0069",
       "family": "Engineering",
       "engine": "engineering",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0069"
     },
     {
@@ -782,9 +777,9 @@
       "name": "SHIRMANI Simulator Knowledge 0070",
       "family": "Knowledge",
       "engine": "knowledge",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0070"
     },
     {
@@ -792,9 +787,9 @@
       "name": "SHIRMANI Manager Calendar & Time 0071",
       "family": "Calendar & Time",
       "engine": "time",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0071"
     },
     {
@@ -802,9 +797,9 @@
       "name": "SHIRMANI Tracker Files & Formats 0072",
       "family": "Files & Formats",
       "engine": "files",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0072"
     },
     {
@@ -812,9 +807,9 @@
       "name": "SHIRMANI Mapper Marketing 0073",
       "family": "Marketing",
       "engine": "marketing",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0073"
     },
     {
@@ -822,9 +817,9 @@
       "name": "SHIRMANI Canvas Creator Tools 0074",
       "family": "Creator Tools",
       "engine": "creator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0074"
     },
     {
@@ -832,9 +827,9 @@
       "name": "SHIRMANI Workbench Nature & Earth 0075",
       "family": "Nature & Earth",
       "engine": "nature",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0075"
     },
     {
@@ -842,9 +837,9 @@
       "name": "SHIRMANI Console Counting & Math 0076",
       "family": "Counting & Math",
       "engine": "calculator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0076"
     },
     {
@@ -852,9 +847,9 @@
       "name": "SHIRMANI Assistant Text & Language 0077",
       "family": "Text & Language",
       "engine": "text",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0077"
     },
     {
@@ -862,9 +857,9 @@
       "name": "SHIRMANI Monitor SEO & Web 0078",
       "family": "SEO & Web",
       "engine": "seo",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0078"
     },
     {
@@ -872,9 +867,9 @@
       "name": "SHIRMANI Archive Data Tools 0079",
       "family": "Data Tools",
       "engine": "data",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0079"
     },
     {
@@ -882,9 +877,9 @@
       "name": "SHIRMANI Universal Sketch & Drawing 0080",
       "family": "Sketch & Drawing",
       "engine": "draw",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0080"
     },
     {
@@ -892,9 +887,9 @@
       "name": "SHIRMANI Starter Painting & Pixel Art 0081",
       "family": "Painting & Pixel Art",
       "engine": "pixel",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0081"
     },
     {
@@ -902,9 +897,9 @@
       "name": "SHIRMANI Quick Mini Games 0082",
       "family": "Mini Games",
       "engine": "game",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0082"
     },
     {
@@ -912,9 +907,9 @@
       "name": "SHIRMANI Pro Education 0083",
       "family": "Education",
       "engine": "quiz",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0083"
     },
     {
@@ -922,9 +917,9 @@
       "name": "SHIRMANI Studio Research 0084",
       "family": "Research",
       "engine": "research",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0084"
     },
     {
@@ -932,9 +927,9 @@
       "name": "SHIRMANI Mini Productivity 0085",
       "family": "Productivity",
       "engine": "productivity",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0085"
     },
     {
@@ -942,9 +937,9 @@
       "name": "SHIRMANI Advanced Audio & Media 0086",
       "family": "Audio & Media",
       "engine": "media",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0086"
     },
     {
@@ -952,9 +947,9 @@
       "name": "SHIRMANI Smart Commerce 0087",
       "family": "Commerce",
       "engine": "commerce",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0087"
     },
     {
@@ -962,9 +957,9 @@
       "name": "SHIRMANI Express Accessibility 0088",
       "family": "Accessibility",
       "engine": "access",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0088"
     },
     {
@@ -972,9 +967,9 @@
       "name": "SHIRMANI Creator Visualization 0089",
       "family": "Visualization",
       "engine": "visual",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0089"
     },
     {
@@ -982,9 +977,9 @@
       "name": "SHIRMANI Research Security & Quality 0090",
       "family": "Security & Quality",
       "engine": "quality",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0090"
     },
     {
@@ -992,9 +987,9 @@
       "name": "SHIRMANI Classroom AI Prompt Tools 0091",
       "family": "AI Prompt Tools",
       "engine": "ai",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0091"
     },
     {
@@ -1002,9 +997,9 @@
       "name": "SHIRMANI Mobile ML/NLP Tools 0092",
       "family": "ML/NLP Tools",
       "engine": "nlp",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0092"
     },
     {
@@ -1012,9 +1007,9 @@
       "name": "SHIRMANI Visual Quantum-Inspired 0093",
       "family": "Quantum-Inspired",
       "engine": "quantum",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0093"
     },
     {
@@ -1022,9 +1017,9 @@
       "name": "SHIRMANI Batch Engineering 0094",
       "family": "Engineering",
       "engine": "engineering",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0094"
     },
     {
@@ -1032,9 +1027,9 @@
       "name": "SHIRMANI Insight Knowledge 0095",
       "family": "Knowledge",
       "engine": "knowledge",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0095"
     },
     {
@@ -1042,9 +1037,9 @@
       "name": "SHIRMANI Toolkit Calendar & Time 0096",
       "family": "Calendar & Time",
       "engine": "time",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0096"
     },
     {
@@ -1052,9 +1047,9 @@
       "name": "SHIRMANI Generator Files & Formats 0097",
       "family": "Files & Formats",
       "engine": "files",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0097"
     },
     {
@@ -1062,9 +1057,9 @@
       "name": "SHIRMANI Analyzer Marketing 0098",
       "family": "Marketing",
       "engine": "marketing",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0098"
     },
     {
@@ -1072,9 +1067,9 @@
       "name": "SHIRMANI Planner Creator Tools 0099",
       "family": "Creator Tools",
       "engine": "creator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0099"
     },
     {
@@ -1082,9 +1077,9 @@
       "name": "SHIRMANI Lab Nature & Earth 0100",
       "family": "Nature & Earth",
       "engine": "nature",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0100"
     },
     {
@@ -1092,9 +1087,9 @@
       "name": "SHIRMANI Workspace Counting & Math 0101",
       "family": "Counting & Math",
       "engine": "calculator",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0101"
     },
     {
@@ -1102,9 +1097,9 @@
       "name": "SHIRMANI Dashboard Text & Language 0102",
       "family": "Text & Language",
       "engine": "text",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0102"
     },
     {
@@ -1112,9 +1107,9 @@
       "name": "SHIRMANI Explorer SEO & Web 0103",
       "family": "SEO & Web",
       "engine": "seo",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0103"
     },
     {
@@ -1122,9 +1117,9 @@
       "name": "SHIRMANI Builder Data Tools 0104",
       "family": "Data Tools",
       "engine": "data",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0104"
     },
     {
@@ -1132,9 +1127,9 @@
       "name": "SHIRMANI Converter Sketch & Drawing 0105",
       "family": "Sketch & Drawing",
       "engine": "draw",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0105"
     },
     {
@@ -1142,9 +1137,9 @@
       "name": "SHIRMANI Inspector Painting & Pixel Art 0106",
       "family": "Painting & Pixel Art",
       "engine": "pixel",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0106"
     },
     {
@@ -1152,9 +1147,9 @@
       "name": "SHIRMANI Composer Mini Games 0107",
       "family": "Mini Games",
       "engine": "game",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0107"
     },
     {
@@ -1162,9 +1157,9 @@
       "name": "SHIRMANI Maker Education 0108",
       "family": "Education",
       "engine": "quiz",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0108"
     },
     {
@@ -1172,9 +1167,9 @@
       "name": "SHIRMANI Trainer Research 0109",
       "family": "Research",
       "engine": "research",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0109"
     },
     {
@@ -1182,9 +1177,9 @@
       "name": "SHIRMANI Simulator Productivity 0110",
       "family": "Productivity",
       "engine": "productivity",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0110"
     },
     {
@@ -1192,9 +1187,9 @@
       "name": "SHIRMANI Manager Audio & Media 0111",
       "family": "Audio & Media",
       "engine": "media",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0111"
     },
     {
@@ -1202,9 +1197,9 @@
       "name": "SHIRMANI Tracker Commerce 0112",
       "family": "Commerce",
       "engine": "commerce",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0112"
     },
     {
@@ -1212,9 +1207,9 @@
       "name": "SHIRMANI Mapper Accessibility 0113",
       "family": "Accessibility",
       "engine": "access",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0113"
     },
     {
@@ -1222,9 +1217,9 @@
       "name": "SHIRMANI Canvas Visualization 0114",
       "family": "Visualization",
       "engine": "visual",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0114"
     },
     {
@@ -1232,9 +1227,9 @@
       "name": "SHIRMANI Workbench Security & Quality 0115",
       "family": "Security & Quality",
       "engine": "quality",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0115"
     },
     {
@@ -1242,9 +1237,9 @@
       "name": "SHIRMANI Console AI Prompt Tools 0116",
       "family": "AI Prompt Tools",
       "engine": "ai",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0116"
     },
     {
@@ -1252,9 +1247,9 @@
       "name": "SHIRMANI Assistant ML/NLP Tools 0117",
       "family": "ML/NLP Tools",
       "engine": "nlp",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0117"
     },
     {
@@ -1262,9 +1257,9 @@
       "name": "SHIRMANI Monitor Quantum-Inspired 0118",
       "family": "Quantum-Inspired",
       "engine": "quantum",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0118"
     },
     {
@@ -1272,9 +1267,9 @@
       "name": "SHIRMANI Archive Engineering 0119",
       "family": "Engineering",
       "engine": "engineering",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0119"
     },
     {
@@ -1282,9 +1277,9 @@
       "name": "SHIRMANI Universal Knowledge 0120",
       "family": "Knowledge",
       "engine": "knowledge",
-      "stage": "FACTORY_READY",
-      "next_stage": "PRODUCT_PACKAGE",
-      "commercial_status": "CATALOG_READY",
+      "stage": "FACTORY_CANDIDATE",
+      "next_stage": "EVIDENCE_GATE",
+      "commercial_status": "NOT_PUBLISHED_PENDING_EVIDENCE",
       "public_route": "products/production-launch-center.html?id=SP-0120"
     }
   ]
