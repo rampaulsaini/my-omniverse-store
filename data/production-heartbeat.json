@@ -9,10 +9,10 @@
     "READY_FOR_QC": 5000
   },
   "commercial_status_counts": {
-    "CATALOG_READY": 5000
+    "NOT_PUBLISHED_PENDING_EVIDENCE": 5000
   },
-  "published_product_count": 4,
+  "published_product_count": 0,
   "production_candidate_count": 5000,
-  "showroom_route": "supreme-public-showroom.html",
+  "showroom_route": "production-catalog.html",
   "updated_at_utc": "2026-12-02T09:07:56.997832+00:00"
 }
