@@ -36,10 +36,10 @@ jobs:
                     "name":p.get("name"),
                     "family":p.get("family"),
                     "engine":p.get("engine"),
-                    "stage":"FACTORY_READY",
-                    "next_stage":"PRODUCT_PACKAGE",
+                    "stage":"FACTORY_CANDIDATE",
+                    "next_stage":"EVIDENCE_GATE",
                     "commercial_status":"SOLD" if p.get("commercial_status") == "SOLD" else "NOT_PUBLISHED_PENDING_EVIDENCE",
-                    "public_route":p.get("access")
+                    "public_route":None
                   })
 
           out={
@@ -79,13 +79,14 @@ jobs:
                 "engine":engine,
                 "stage":"PRODUCT_PACKAGE",
                 "module_type":"RUNNABLE_FACTORY_MODE",
-                "module_url":"https://rampaulsaini.github.io/Shirmani-Research-Institute-Shirmani-Research-Institute-/products/1000-digital-product-factory.html?id="+str(pid),
+                "module_url":None,
                 "short_description":p.get("short_description") or ("कार्यशील "+family+" digital product — "+engine+" engine."),
-                "long_description_route":"https://rampaulsaini.github.io/Shirmani-Research-Institute-Shirmani-Research-Institute-/products/1000-digital-product-factory.html?id="+str(pid),
-                "qr_route":"https://rampaulsaini.github.io/Shirmani-Research-Institute-Shirmani-Research-Institute-/products/1000-digital-product-factory.html?id="+str(pid),
+                "long_description_route":None,
+                "qr_route":None,
                 "visual_identity_seed":str(pid)+"|"+family+"|"+engine,
-                "price_inr":(published_item or {}).get("price_inr") or (89 if engine in {"calculator","text","data","time","files"} else 193),
+                "price_inr":(published_item or {}).get("price_inr"),
                 "offer_status":"NOT_CONFIGURED",
+                "commercial_status":"SOLD" if published_item else "NOT_PUBLISHED_PENDING_EVIDENCE",
                 "qc_gate":"QC-PROD-"+str(pid),
                 "dispatch":"NO",
                 "sale_status":"PUBLISHED" if published_item else "NOT_PUBLISHED",
@@ -110,7 +111,7 @@ jobs:
                 "commercial_status_counts":dict(commercial),
                 "published_product_count":len(published),
                 "production_candidate_count":len(queue),
-                "showroom_route":"supreme-public-showroom.html",
+                "showroom_route":"production-catalog.html",
                 "updated_at_utc":datetime.now(timezone.utc).isoformat()
               }
               json.dump(hb,f,ensure_ascii=False,indent=2); f.write("\n")
