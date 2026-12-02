@@ -4,8 +4,8 @@
   "name": "SHIRMANI Product Passport Studio",
   "category": "Productivity",
   "engine": "browser-native",
-  "short_description": "Create a portable product identity, usage guide and QR-linked passport.",
-  "full_description": "An interactive browser tool that builds a structured product passport containing a unique ID, category, short and full descriptions, usage guide, INR price, version, QR navigation link and explicit QC/dispatch fields. Exports JSON and supports print-to-PDF.",
+  "short_description": "Internal preproduction candidate; not available for public use or sale.",
+  "full_description": "A candidate product concept retained for internal evaluation only. No verified public module, independent QC, buyer demand, final price, or delivery route is approved.",
   "usage_guide": [
     "Enter product name and unique ID.",
     "Add category, concise description, full description and usage steps.",
@@ -14,9 +14,12 @@
     "Download the JSON or print/save the passport as PDF.",
     "Use the QR to navigate back to the product page."
   ],
-  "module_url": "https://rampaulsaini.github.io/my-omniverse-store/products/shirmani-product-passport-studio.html",
-  "commercial_status": "DEMO_ONLY",
+  "module_url": null,
+  "commercial_status": "PREPRODUCTION_ONLY",
   "qc_status": "NOT_YET_RECORDED",
   "dispatch_status": "NO",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "public_visibility": "NOT_PUBLISHED",
+  "price_inr": null,
+  "price_status": "NOT_SET"
 }
