@@ -23,7 +23,7 @@ jobs:
           assert p["commercial_status"] == "PREPRODUCTION_ONLY"
           assert p["public_visibility"] == "NOT_PUBLISHED"
           assert p["price_inr"] is None
-          print("PRODUCT_PACKAGE_READY:", p["product_id"], p["name"])
+          print("PREPRODUCTION_CANDIDATE_ONLY:", p["product_id"], p["name"])
           print("DEMO_MODULE_EXISTS: false")
           print("PUBLIC_VISIBILITY: NOT_PUBLISHED")
           print("COMMERCIAL_STATUS: PREPRODUCTION_ONLY")
